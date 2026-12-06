@@ -9,7 +9,7 @@ Official site for the [Stormbites](https://www.youtube.com/@StormbitesHQ) YouTub
 
 ## What this is
 
-A static site: home, about, privacy, and terms. The homepage lists the latest public Shorts from the channel’s RSS feed. Until the first videos go public, it shows a “First episodes drop Dec 6” state.
+A static site: home, about, privacy, and terms. The homepage has a schedule of upcoming Shorts (real titles and premiere times), topic cards, and a short note on how the videos are made. After a Short goes public, its card becomes a YouTube link automatically. The homepage also reads `videos.json` when that file has public items.
 
 The privacy policy is written for Google OAuth verification of **Stormbites Uploader**, the internal tool that uses the YouTube Data API to upload and manage videos on our own channel.
 
